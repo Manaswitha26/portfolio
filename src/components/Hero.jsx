@@ -24,7 +24,7 @@ export default function Hero() {
         <div className="mt-8 text-2xl md:text-4xl font-semibold text-gray-300">
           <TypeAnimation
             sequence={[
-              "Software Engineering Student", 2000,
+              "Computer Science", 2000,
               "AI & Machine Learning", 2000,
               "Java | Python | JavaScript", 2000,
               "Building with RAG and LLMs", 2000,
